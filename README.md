@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Animated night scene with a dragon flying over mountains and a neon grid" width="100%">
+  <img src="assets/header.svg" alt="Technology is my magic: a silver spirit dragon flying over a moonlit castle and lake" width="100%">
 </p>
 
 ## About me
