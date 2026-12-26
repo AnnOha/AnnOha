@@ -1,15 +1,14 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Anna Ohanian, apprentice software engineer and computer science student" width="100%">
+  <img src="assets/header.svg" alt="Animated night scene with a dragon flying over mountains and a neon grid" width="100%">
 </p>
 
 ## About me
 
-I'm an apprentice software engineer based in Leer, Germany, and I'm studying for a B.Sc. in Computer Science by distance learning.
+I enjoy building software that solves real problems, and I like learning how things work, from the database to the circuit board.
 
-- 💼 **At work:** test automation and development with Delphi and C#
-- 🎓 **Studying:** data structures, database systems and Unix systems
-- 🤝 **Beyond code:** mentoring interns, helping run IT taster days for children and supporting women in tech
-- 🌍 **Languages:** Ukrainian (native), German (fluent), English and Russian (advanced)
+- 💼 **Focus:** web development, test automation and databases
+- 🌱 **Always learning:** new tools, cleaner code and better ways to test it
+- 🎨 **Hobbies:** 3D art and game making, tinkering with electronics, designing digital planners and fantasy worlds with dragons
 
 ## Tech stack
 
