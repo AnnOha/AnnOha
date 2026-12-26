@@ -6,7 +6,7 @@
 
 I enjoy building software that solves real problems, and I like learning how things work, from the database to the circuit board.
 
-- 💼 **Focus:** web development, test automation and databases
+- 💼 **Focus:** web development with TypeScript and React, test automation and databases
 - 🌱 **Always learning:** new tools, cleaner code and better ways to test it
 - 🎨 **Hobbies:** 3D art and game making, tinkering with electronics, designing digital planners and fantasy worlds with dragons
 
@@ -15,6 +15,7 @@ I enjoy building software that solves real problems, and I like learning how thi
 **Languages**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
